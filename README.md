@@ -1,5 +1,7 @@
 # Nuclear Power Plants Worldwide — Interactive Map
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=nuclear-power-plants)
+
 An interactive world map of **362 nuclear power plant sites** (968 reactor units, 45 countries),
 built from the nuclear-power-plants-worldwide.xlsx dataset
 (Wikipedia “List of commercial nuclear reactors”, compiling IAEA PRIS data, September 2026).
